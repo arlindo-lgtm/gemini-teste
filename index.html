@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento Transformador | Transforme Sua Carreira</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons (social media) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        /* Custom styles for background and font */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* light slate/off-white */
+            color: #1e293b; /* dark slate */
+        }
+        /* Custom utility for subtle shadow on cards */
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Gradient for Hero CTA (Futuristic Gold/Cyan Effect) */
+        .cta-gradient {
+            background-image: linear-gradient(to right, #f59e0b, #ea580c); /* Amber to Orange-700 */
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .cta-gradient:hover {
+            transform: translateY(-2px);
+            /* A sombra já é o brilho dourado (glow) */
+            box-shadow: 0 12px 20px -5px rgba(245, 158, 11, 0.6), 0 4px 6px -4px rgba(245, 158, 11, 0.4);
+        }
+        
+        /* Fundo Neuronal Escuro com Overlay para Legibilidade */
+        .hero-bg-neural {
+            /* Adiciona um gradiente escuro por cima da imagem para garantir que o texto seja legível */
+            background-image: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.9)), 
+                              url('futuristic-digital-artwork-of-glowing-ne_xhdgsqDCSguNj1x6XHjE0g_isw4ki9AQWafQ6hQ0btuzQ (1).jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Efeito de paralaxe sutil */
+        }
+
+        /* Gradiente de Texto para o Título Principal (Ciano para Dourado) */
+        .text-gradient-hero {
+            background: -webkit-linear-gradient(left, #06b6d4, #f59e0b); 
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        /* Rodapé com Gradiente Escuro */
+        .footer-gradient {
+            background-image: linear-gradient(to bottom, #1e293b, #0f172a);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header / Navbar (Sticky) -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <a href="#" class="text-xl font-extrabold text-[#1e293b]">Academia de Excelência Profissional</a>
+            <!-- Botão com cor Ciano Futurista -->
+            <a href="#final-cta" class="px-4 py-2 bg-cyan-600 text-white text-sm font-semibold rounded-lg hover:bg-cyan-700 transition duration-300 shadow-lg">Inscreva-se Agora</a>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto">
+
+        <!-- 🎯 1. Hero Section (Design Escuro/Futurista com Imagem de Fundo) -->
+        <section id="hero" class="py-16 md:py-24 hero-bg-neural text-white rounded-b-3xl shadow-xl">
+            <div class="px-4 sm:px-6 lg:px-8 text-center">
+                
+                <!-- Título com Gradiente de Texto Ciano-Dourado -->
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4 leading-tight">
+                    <span class="text-gradient-hero">Transforme Sua Carreira com Estratégias Comprovadas</span>
+                </h1>
+                
+                <p class="text-xl sm:text-2xl text-slate-300 mb-10 max-w-3xl mx-auto">
+                    Descubra os segredos usados por profissionais de elite para alcançar resultados extraordinários em tempo recorde
+                </p>
+
+                <div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-6 mb-12 text-left">
+                    <!-- Cards de Destaque com Acento Dourado/Laranja -->
+                    <div class="bg-white/10 p-4 rounded-xl backdrop-blur-sm card-shadow border border-cyan-700 shadow-xl shadow-cyan-900/50">
+                        <i class="fas fa-check-circle text-amber-400 mr-3"></i> Metodologias testadas em +1000 casos reais
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-xl backdrop-blur-sm card-shadow border border-cyan-700 shadow-xl shadow-cyan-900/50">
+                        <i class="fas fa-check-circle text-amber-400 mr-3"></i> Estratégias que funcionam em qualquer mercado
+                    </div>
+                    <div class="bg-white/10 p-4 rounded-xl backdrop-blur-sm card-shadow border border-cyan-700 shadow-xl shadow-cyan-900/50">
+                        <i class="fas fa-check-circle text-amber-400 mr-3"></i> Resultados visíveis em 30 dias ou menos
+                    </div>
+                </div>
+
+                <div class="bg-white/15 p-6 rounded-xl max-w-xl mx-auto mb-10 italic border-l-4 border-cyan-500 shadow-lg shadow-cyan-500/30">
+                    <p class="text-lg font-medium text-slate-200">
+                        "Se você continuar fazendo as mesmas coisas, terá os mesmos resultados. É hora de elevar seu padrão profissional."
+                    </p>
+                </div>
+
+                <!-- CTA com Gradiente Dourado/Laranja e Brilho (Glow) -->
+                <a href="#final-cta" class="inline-block px-12 py-4 cta-gradient text-white text-xl font-bold rounded-full shadow-2xl cta-glow uppercase tracking-wider">
+                    Garanta Sua Vaga Agora
+                </a>
+                
+                <p class="mt-4 text-sm text-slate-400 font-semibold">
+                    Mais de 5.000 profissionais já transformaram suas carreiras
+                </p>
+            </div>
+        </section>
+
+        <!-- ✨ Novo: Personalização de Impacto (Powered by Gemini) -->
+        <section id="personalization" class="py-12 px-4 sm:px-6 lg:px-8 bg-gray-900 text-white shadow-xl">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold text-cyan-400 mb-2">
+                    ✨ Calcule Seu Impacto Pessoal
+                </h2>
+                <p class="text-lg text-slate-300 mb-8">
+                    Insira seu cargo/meta atual e veja como o conteúdo do evento se aplica diretamente ao seu crescimento.
+                </p>
+
+                <div class="flex flex-col md:flex-row gap-4 mb-6">
+                    <input type="text" id="career-input" placeholder="Ex: Analista de Vendas com meta de promoção" class="flex-grow p-3 rounded-lg bg-gray-700 border border-cyan-500 text-white placeholder-gray-400 focus:outline-none focus:border-amber-500">
+                    <button id="generate-impact-btn" class="px-8 py-3 bg-cyan-600 text-white font-bold rounded-lg hover:bg-cyan-700 transition duration-300 shadow-lg shadow-cyan-600/50">
+                        Gerar Plano de Ação ✨
+                    </button>
+                </div>
+                
+                <div id="impact-result-container" class="mt-8 p-6 bg-gray-800 rounded-xl border-l-4 border-amber-500 text-left hidden">
+                    <p class="text-sm font-semibold text-amber-400 mb-2">Seu Plano de Transformação (Baseado no Evento):</p>
+                    <div id="impact-result-text" class="text-lg text-slate-200"></div>
+                    <div id="impact-loading" class="text-cyan-400 mt-3 hidden">
+                        <i class="fas fa-spinner fa-spin mr-2"></i> Analisando suas estratégias...
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 🏛 2. Credibilidade Section -->
+        <section id="credibility" class="py-12 px-4 sm:px-6 lg:px-8">
+            <div class="bg-white p-8 rounded-2xl shadow-lg card-shadow border border-gray-100">
+                <h2 class="text-center text-xl font-bold uppercase tracking-widest text-gray-500 mb-8">
+                    Baseado em Referências de Excelência Global
+                </h2>
+                <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+                    <!-- Logos em Tons de Cinza/Ciano -->
+                    <div class="text-center">
+                        <img src="https://placehold.co/120x40/e2e8f0/06b6d4?text=Harvard" alt="Logo Harvard Business School" class="h-10 opacity-70 mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/120x40/e2e8f0/06b6d4?text=Harvard'">
+                        <p class="mt-2 text-sm font-semibold text-gray-700">Metodologia Validada</p>
+                    </div>
+                    <div class="text-center">
+                        <img src="https://placehold.co/120x40/e2e8f0/06b6d4?text=Stanford" alt="Logo Stanford University" class="h-10 opacity-70 mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/120x40/e2e8f0/06b6d4?text=Stanford'">
+                        <p class="mt-2 text-sm font-semibold text-gray-700">Pesquisa Aplicada</p>
+                    </div>
+                    <div class="text-center">
+                        <img src="https://placehold.co/120x40/e2e8f0/06b6d4?text=McKinsey" alt="Logo McKinsey & Company" class="h-10 opacity-70 mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/120x40/e2e8f0/06b6d4?text=McKinsey'">
+                        <p class="mt-2 text-sm font-semibold text-gray-700">Estratégias Corporativas</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 🧪 3. Condutas Práticas Section -->
+        <section id="practices" class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-50 rounded-2xl mx-4 sm:mx-6 lg:mx-8 shadow-inner">
+            <div class="text-center max-w-4xl mx-auto">
+                <h2 class="text-3xl sm:text-4xl font-bold text-cyan-700 mb-3">
+                    Práticas Que Realmente Fazem a Diferença
+                </h2>
+                <p class="text-xl text-gray-600 mb-10">
+                    Você vai aprender técnicas práticas, não teoria abstrata
+                </p>
+
+                <div class="space-y-6 text-left text-lg text-gray-700 mb-12">
+                    <p>Durante este evento intensivo, você terá acesso às estratégias exatas utilizadas por profissionais que faturam **6 e 7 dígitos anualmente**.</p>
+                    <p>Cada método foi testado em centenas de casos reais e adaptado para diferentes perfis e mercados.</p>
+                    <p>Não importa seu nível atual - estas técnicas funcionam tanto para iniciantes quanto para experientes.</p>
+                </div>
+                
+                <!-- CTA com Gradiente Dourado/Laranja e Brilho (Glow) -->
+                <a href="#final-cta" class="inline-block px-10 py-3 cta-gradient text-white text-lg font-bold rounded-full shadow-xl cta-glow uppercase tracking-wider">
+                    Quero Transformar Minha Carreira Agora
+                </a>
+            </div>
+        </section>
+
+        <!-- 📅 4. Cronograma Section -->
+        <section id="schedule" class="py-16 px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-cyan-700 mb-12">
+                Cronograma de Aulas Intensivas
+            </h2>
+
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
+                <!-- Aula 1 - Borda Ciano, Destaque Dourado -->
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-xl border-t-4 border-cyan-600">
+                    <h3 class="text-2xl font-extrabold text-slate-800 mb-2">
+                        Aula 1: <span class="text-amber-600">15 de Outubro 19h00</span>
+                    </h3>
+                    <ul class="space-y-3 text-gray-700 mt-4 list-disc list-inside">
+                        <li class="font-medium"><i class="fas fa-brain text-cyan-500 mr-2"></i> Mindset de Alta Performance</li>
+                        <li class="font-medium"><i class="fas fa-rocket text-cyan-500 mr-2"></i> Estratégias de Posicionamento</li>
+                        <li class="font-medium"><i class="fas fa-sitemap text-cyan-500 mr-2"></i> Técnicas de Networking Avançado</li>
+                        <li class="font-medium"><i class="fas fa-globe text-cyan-500 mr-2"></i> Construção de Autoridade Digital</li>
+                    </ul>
+                </div>
+
+                <!-- Aula 2 - Borda Dourada, Destaque Ciano -->
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-xl border-t-4 border-amber-600">
+                    <h3 class="text-2xl font-extrabold text-slate-800 mb-2">
+                        Aula 2: <span class="text-cyan-600">16 de Outubro 19h00</span>
+                    </h3>
+                    <ul class="space-y-3 text-gray-700 mt-4 list-disc list-inside">
+                        <li class="font-medium"><i class="fas fa-handshake text-amber-500 mr-2"></i> Negociação de Alto Nível</li>
+                        <li class="font-medium"><i class="fas fa-clock text-amber-500 mr-2"></i> Gestão de Tempo Executiva</li>
+                        <li class="font-medium"><i class="fas fa-bullhorn text-amber-500 mr-2"></i> Comunicação Persuasiva</li>
+                        <li class="font-medium"><i class="fas fa-list-check text-amber-500 mr-2"></i> Plano de Ação Personalizado</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 👨‍⚕️ 5. Professores Section -->
+        <section id="instructors" class="py-16 px-4 sm:px-6 lg:px-8 bg-slate-100 rounded-2xl mx-4 sm:mx-6 lg:mx-8 shadow-inner">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-cyan-700 mb-12">
+                Seu Mentor: Dr. Carlos Silva
+            </h2>
+            <div class="max-w-3xl mx-auto bg-white p-8 md:p-10 rounded-2xl shadow-2xl flex flex-col md:flex-row items-center gap-6 border-4 border-double border-cyan-300">
+                <div class="flex-shrink-0">
+                    <img src="https://placehold.co/180x180/06b6d4/ffffff?text=Carlos" alt="Foto do Dr. Carlos Silva" class="w-40 h-40 object-cover rounded-full border-4 border-cyan-600 shadow-md shadow-cyan-500/50" onerror="this.onerror=null;this.src='https://placehold.co/180x180/06b6d4/ffffff?text=Carlos'">
+                </div>
+                <div class="md:text-left text-center">
+                    <h3 class="text-2xl font-bold text-slate-800">Dr. Carlos Silva</h3>
+                    <p class="text-lg font-semibold text-amber-600 mb-4">CEO & Estrategista Executivo</p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li><i class="fas fa-graduation-cap text-cyan-500 mr-2"></i> MBA Harvard Business School</li>
+                        <li><i class="fas fa-building text-cyan-500 mr-2"></i> Ex-Consultor McKinsey & Company</li>
+                        <li><i class="fas fa-users text-cyan-500 mr-2"></i> Mentor de 200+ executivos</li>
+                        <li><i class="fas fa-book text-cyan-500 mr-2"></i> Autor de 3 livros best-sellers</li>
+                    </ul>
+                    <p class="mt-4 text-sm italic text-gray-500">
+                        Foco: Estratégias de alta performance e liderança executiva.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ⏳ 6. Contagem Regressiva & CTA Final Section -->
+        <section id="final-cta" class="py-16 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center bg-white p-8 md:p-12 rounded-3xl shadow-2xl border-2 border-cyan-500">
+                
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-cyan-700 mb-6">
+                    Evento Intensivo de Transformação Profissional
+                </h2>
+                
+                <p class="text-xl font-semibold text-gray-600 mb-8">
+                    15 e 16 de Outubro • 19h às 22h
+                </p>
+
+                <!-- Countdown Timer - Destaque em Dourado/Laranja -->
+                <div id="countdown-container" class="bg-amber-50 p-6 rounded-xl mb-8 border border-amber-400 shadow-lg shadow-amber-500/30">
+                    <p class="text-lg font-bold text-amber-600 mb-3 uppercase tracking-wider" id="countdown-title">
+                        LOTE ESPECIAL DE R$197 TERMINA EM
+                    </p>
+                    <div class="flex justify-center space-x-4 md:space-x-8 text-slate-800 font-extrabold" id="countdown-timer">
+                        <div class="text-center">
+                            <span class="text-4xl md:text-5xl lg:text-6xl block text-cyan-700" id="days">00</span>
+                            <span class="text-sm uppercase tracking-wide">Dias</span>
+                        </div>
+                        <span class="text-4xl md:text-5xl lg:text-6xl text-amber-600">:</span>
+                        <div class="text-center">
+                            <span class="text-4xl md:text-5xl lg:text-6xl block text-cyan-700" id="hours">00</span>
+                            <span class="text-sm uppercase tracking-wide">Horas</span>
+                        </div>
+                        <span class="text-4xl md:text-5xl lg:text-6xl text-amber-600">:</span>
+                        <div class="text-center">
+                            <span class="text-4xl md:text-5xl lg:text-6xl block text-cyan-700" id="minutes">00</span>
+                            <span class="text-sm uppercase tracking-wide">Minutos</span>
+                        </div>
+                        <span class="text-4xl md:text-5xl lg:text-6xl text-amber-600">:</span>
+                        <div class="text-center">
+                            <span class="text-4xl md:text-5xl lg:text-6xl block text-cyan-700" id="seconds">00</span>
+                            <span class="text-sm uppercase tracking-wide">Segundos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Price and CTA -->
+                <div class="flex justify-center items-baseline gap-4 mb-4">
+                    <p class="text-2xl font-light text-gray-500 line-through">De R$497</p>
+                    <p class="text-4xl font-extrabold text-slate-800">
+                        Por Apenas
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-10">
+                    <!-- Destaque de Preço em Dourado/Laranja Forte -->
+                    <p class="text-3xl md:text-4xl font-extrabold text-amber-600">
+                        12x de R$19,70
+                    </p>
+                    <p class="text-2xl font-bold text-gray-700">
+                        ou R$197 à vista
+                    </p>
+                </div>
+
+                <!-- CTA Principal com Gradiente Dourado/Laranja e Brilho (Glow) -->
+                <a href="#" class="inline-block w-full sm:w-auto px-16 py-5 cta-gradient text-white text-2xl font-bold rounded-full shadow-2xl cta-glow uppercase tracking-wider">
+                    COMPRAR AGORA
+                </a>
+
+                <!-- Bonuses and Details - Icones Ciano -->
+                <div class="mt-12 text-left bg-gray-100 p-6 rounded-xl border border-gray-200">
+                    <h4 class="text-xl font-bold text-cyan-700 mb-4">O que está incluso:</h4>
+                    <div class="grid sm:grid-cols-2 gap-4 text-gray-700">
+                        <p><i class="fas fa-calendar-alt text-cyan-500 mr-2"></i> 2 dias de conteúdo intensivo</p>
+                        <p><i class="fas fa-users text-cyan-500 mr-2"></i> Comunidade exclusiva</p>
+                        <p><i class="fas fa-file-pdf text-cyan-500 mr-2"></i> Acesso aos materiais por 1 ano</p>
+                        <p><i class="fas fa-table text-cyan-500 mr-2"></i> Bônus: Planilha de metas</p>
+                        <p><i class="fas fa-certificate text-cyan-500 mr-2"></i> Certificado de participação</p>
+                        <p><i class="fas fa-comment-dots text-cyan-500 mr-2"></i> Sessão de Q&A ao vivo</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ❓ 7. FAQ Section - Titulos Ciano -->
+        <section id="faq" class="py-16 px-4 sm:px-6 lg:px-8 bg-white rounded-t-3xl shadow-inner mt-8">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-cyan-700 mb-12">
+                Dúvidas Frequentes
+            </h2>
+            
+            <div class="max-w-3xl mx-auto space-y-6">
+                <!-- FAQ Item 1 -->
+                <div class="border-b border-gray-200 pb-4">
+                    <h3 class="text-xl font-semibold text-cyan-700 mb-2">Para quem é este evento?</h3>
+                    <p class="text-gray-600">Para profissionais que querem acelerar sua carreira e alcançar resultados extraordinários, independente do setor ou nível atual.</p>
+                </div>
+                <!-- FAQ Item 2 -->
+                <div class="border-b border-gray-200 pb-4">
+                    <h3 class="text-xl font-semibold text-cyan-700 mb-2">Preciso ter experiência prévia?</h3>
+                    <p class="text-gray-600">Não. As estratégias são adaptáveis para qualquer nível, desde iniciantes até executivos experientes.</p>
+                </div>
+                <!-- FAQ Item 3 -->
+                <div class="border-b border-gray-200 pb-4">
+                    <h3 class="text-xl font-semibold text-cyan-700 mb-2">Como funciona o acesso?</h3>
+                    <p class="text-gray-600">Após a inscrição, você receberá o link de acesso por email. As aulas são ao vivo com interação em tempo real.</p>
+                </div>
+                <!-- FAQ Item 4 -->
+                <div>
+                    <h3 class="text-xl font-semibold text-cyan-700 mb-2">Há garantia?</h3>
+                    <p class="text-gray-600">Sim! **Garantia total de 7 dias.** Se não ficar satisfeito, devolvemos 100% do valor investido.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ⚡ 8. Footer (Design Escuro com Gradiente) -->
+    <footer class="footer-gradient text-white py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-lg font-bold mb-4 text-cyan-400">Academia de Excelência Profissional</p>
+            <div class="flex justify-center space-x-6 mb-4">
+                <!-- Ícones de redes sociais Ciano -->
+                <a href="#" class="text-gray-400 hover:text-cyan-400 transition duration-300">
+                    <i class="fab fa-linkedin fa-lg"></i> LinkedIn
+                </a>
+                <a href="#" class="text-gray-400 hover:text-cyan-400 transition duration-300">
+                    <i class="fab fa-instagram fa-lg"></i> Instagram
+                </a>
+            </div>
+            <p class="text-sm text-gray-500 mt-6">&copy; 2025 Academia de Excelência Profissional. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Countdown Timer and Gemini API -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Data de término (não alterada, apenas cor)
+            const countdownDate = new Date("2025-10-15T22:00:00Z").getTime(); 
+            const timerElements = {
+                days: document.getElementById('days'),
+                hours: document.getElementById('hours'),
+                minutes: document.getElementById('minutes'),
+                seconds: document.getElementById('seconds')
+            };
+            const countdownContainer = document.getElementById('countdown-container');
+            
+            // Function to pad numbers with leading zero
+            const pad = (num) => String(num).padStart(2, '0');
+
+            function updateCountdown() {
+                const now = new Date().getTime();
+                const distance = countdownDate - now;
+
+                if (distance < 0) {
+                    clearInterval(interval);
+                    // Mensagem de encerramento em ciano/dourado
+                    countdownContainer.innerHTML = '<p class="text-2xl font-bold text-amber-600">O LOTE ESPECIAL ENCERROU!</p>';
+                    return;
+                }
+
+                // Time calculations for days, hours, minutes and seconds
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                // Update the elements
+                timerElements.days.textContent = pad(days);
+                timerElements.hours.textContent = pad(hours);
+                timerElements.minutes.textContent = pad(minutes);
+                timerElements.seconds.textContent = pad(seconds);
+            }
+
+            // Update the count down every 1 second
+            const interval = setInterval(updateCountdown, 1000);
+            
+            // Run once immediately to avoid initial flicker
+            updateCountdown();
+
+
+            // ------------------------------------------------------------------
+            // GEMINI API INTEGRATION: Personalized Impact Calculator
+            // ------------------------------------------------------------------
+
+            // Gemini API Configuration
+            const API_KEY = ""; // Canvas will provide this at runtime
+            const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${API_KEY}`;
+            
+            // Elements
+            const careerInput = document.getElementById('career-input');
+            const generateBtn = document.getElementById('generate-impact-btn');
+            const resultContainer = document.getElementById('impact-result-container');
+            const resultText = document.getElementById('impact-result-text');
+            const loadingIndicator = document.getElementById('impact-loading');
+
+            // System Instruction for the LLM
+            const systemPrompt = "Você é um mentor executivo de alta performance e estrategista de carreira. Seu objetivo é analisar a entrada do usuário (cargo/meta) e, com base no currículo do evento ('Mindset de Alta Performance', 'Estratégias de Posicionamento', 'Negociação de Alto Nível', 'Gestão de Tempo Executiva', 'Comunicação Persuasiva'), gerar uma análise concisa de 3 pontos em formato de lista (Markdown): 1. O ponto de dor/desafio atual. 2. A principal estratégia do evento que o resolverá. 3. O resultado esperado (em tom motivacional). Mantenha a resposta focada e utilize a linguagem do evento (estratégias, elite, extraordinário). Responda sempre em Português.";
+
+            // --- API Call and Retry Logic (Exponential Backoff) ---
+
+            async function callGeminiAPI(query, maxRetries = 5) {
+                const payload = {
+                    contents: [{ parts: [{ text: query }] }],
+                    systemInstruction: { parts: [{ text: systemPrompt }] },
+                };
+
+                for (let attempt = 0; attempt < maxRetries; attempt++) {
+                    try {
+                        const response = await fetch(API_URL, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify(payload)
+                        });
+
+                        if (response.status === 429 && attempt < maxRetries - 1) {
+                            const delay = Math.pow(2, attempt) * 1000; // Exponential backoff (1s, 2s, 4s...)
+                            await new Promise(resolve => setTimeout(resolve, delay));
+                            continue; // Retry
+                        }
+
+                        if (!response.ok) {
+                            throw new Error(`API retornou status ${response.status}`);
+                        }
+
+                        const result = await response.json();
+                        const text = result.candidates?.[0]?.content?.parts?.[0]?.text;
+
+                        if (text) {
+                            return text;
+                        } else {
+                            console.error("Estrutura de resposta inesperada:", result);
+                            throw new Error("Resposta da API vazia ou mal formatada.");
+                        }
+
+                    } catch (error) {
+                        console.error(`Tentativa ${attempt + 1} falhou:`, error);
+                        if (attempt === maxRetries - 1) {
+                            throw new Error("Falha ao se comunicar com a API do Gemini após várias tentativas.");
+                        }
+                    }
+                }
+            }
+
+            // --- Main Feature Functionality ---
+            
+            generateBtn.addEventListener('click', async () => {
+                const careerStatus = careerInput.value.trim();
+
+                if (careerStatus.length < 10) {
+                    resultContainer.classList.remove('hidden');
+                    resultText.innerHTML = '<p class="text-red-400">Por favor, insira uma descrição de cargo ou meta mais detalhada para uma análise de alto impacto (mínimo 10 caracteres).</p>';
+                    return;
+                }
+
+                // Display loading state
+                resultContainer.classList.remove('hidden');
+                resultText.innerHTML = '';
+                loadingIndicator.classList.remove('hidden');
+                generateBtn.disabled = true;
+
+                try {
+                    const query = `Minha situação atual é: "${careerStatus}". Analise e gere meu Plano de Ação Transformador com base no currículo.`;
+                    const analysis = await callGeminiAPI(query);
+                    
+                    // Format output (LLM returns Markdown text, convert to basic HTML list)
+                    const formattedAnalysis = analysis
+                        .replace(/^- /gm, '<li class="mb-2">') // Convert markdown list items to <li>
+                        .replace(/\n/g, '') // Remove newlines
+                        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>'); // Convert bold markdown to <strong>
+                    
+                    resultText.innerHTML = `<ul class="list-none p-0">${formattedAnalysis}</ul>`;
+                    
+                } catch (error) {
+                    resultText.innerHTML = `<p class="text-red-400">Erro na geração da análise. Tente novamente mais tarde. (${error.message})</p>`;
+                    console.error(error);
+                } finally {
+                    loadingIndicator.classList.add('hidden');
+                    generateBtn.disabled = false;
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
